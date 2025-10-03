@@ -1,0 +1,15 @@
+langchain
+langchain_experimental
+langchain-google-genai
+python-dotenv
+streamlit
+tiktoken
+faiss-cpu
+protobuf
+mysql-connector-python
+pymysql
+sentence-transformers
+chromadb
+pandas
+plotly
+sqlalchemy
